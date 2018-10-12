@@ -4,7 +4,7 @@ MedBloc’s repository is structured as follows:
 In the root directory, it contains 4 folders, composer-artifacts, hp-app, patient-app, web-app. The other files on the root directory are related to git.
  
 ## Composer-artifacts
-The ‘composer-artifacts’ directory contains the files required to form the business network definition. They can be compiled into a .bna file and deployed on the blockchain ledger. This process will be described in section X.
+The ‘composer-artifacts’ directory contains the files required to form the business network definition. They can be compiled into a .bna file and deployed on the blockchain ledger. This process is described in the readme.
  
 In the ‘models’ directory, there is a file called ‘nz.ac.auckland.cto’. “nz.ac.auckland” refers to the namespace given to our BND code. It follows the same principles as packages for Java or namespaces for C#. It is to organize and add an order of hierarchy to code in the BND. In our case, we only refer to one namespace. The CTO defines blockchain artefacts such as the assets, participants, transactions, events, and concepts.
 
