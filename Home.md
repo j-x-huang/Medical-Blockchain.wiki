@@ -5,7 +5,7 @@ Welcome to the MedBloc wiki.
     * Web-app
     * HP-app
     * Patient-app
-* [Web App Walkthrought](https://github.com/j-x-huang/Medical-Blockchain/wiki/Web-App-Walkthrough)
+* [Web App Walkthrough](https://github.com/j-x-huang/Medical-Blockchain/wiki/Web-App-Walkthrough)
     * Admin Web App
     * Healthcare Provider's Web App
     * Patient's Web App
